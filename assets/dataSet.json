@@ -1,0 +1,1652 @@
+[
+    {
+        "citta": "Parigi",
+        "paese": "Francia",
+        "POI": [
+            {
+                "nome": "Torre Eiffel",
+                "descrizione": "Simbolo iconico di Parigi, torre di ferro con vista panoramica sulla città.",
+                "lat": 48.8584,
+                "lng": 2.2945,
+                "img": "https://assets.cityexperiences.com/wp-content/uploads/2023/01/denys-nevozhai-UzagqG756OU-unsplash.jpg"
+            },
+            {
+                "nome": "Museo del Louvre",
+                "descrizione": "Grande museo d’arte con capolavori come la Gioconda.",
+                "lat": 48.8606,
+                "lng": 2.3376,
+                "img": "https://res.klook.com/image/upload/c_fill,w_750,h_563/q_80/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/zgxqivvaleovszchj2j8.jpg"
+            },
+            {
+                "nome": "Cattedrale di Notre-Dame",
+                "descrizione": "Famosa cattedrale gotica sull’Île de la Cité.",
+                "lat": 48.8529,
+                "lng": 2.3500,
+                "img": "https://www.parigionline.com/wp-content/uploads/2014/12/notredame.jpg"
+            },
+            {
+                "nome": "Sacré-Cœur",
+                "descrizione": "Basilica bianca sulla collina di Montmartre con vista ritratta.",
+                "lat": 48.8867,
+                "lng": 2.3431,
+                "img": "https://www.swedishnomad.com/wp-content/images/2020/03/Sacre-Coeur.jpg"
+            },
+            {
+                "nome": "Arco di Trionfo",
+                "descrizione": "Monumento dedicato alle vittorie militari francesi agli Champs-Élysées.",
+                "lat": 48.8738,
+                "lng": 2.2950,
+                "img": "https://www.parigi.eu/ImageHandler.ashx?UploadedFile=true&image=~/App_Data/UserImages/Image/monumenti/arcoditrionfo.jpg"
+            },
+            {
+                "nome": "Palais Royal",
+                "descrizione": "Storico complesso con giardini ed eleganti gallerie.",
+                "lat": 48.8640,
+                "lng": 2.3372,
+                "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/06/74/0f/e7.jpg"
+            },
+            {
+                "nome": "Jardin du Luxembourg",
+                "descrizione": "Vasto giardino con statue, fontane e relax nel cuore di Parigi.",
+                "lat": 48.8462,
+                "lng": 2.3372,
+                "img": "https://img.freepik.com/foto-premium/fauno-danzante-giardino-del-lussemburgo-jardin-du-luxembourg-a-parigi-francia_501530-3923.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Londra",
+        "paese": "Regno Unito",
+        "POI": [
+            {
+                "nome": "Palazzo di Westminster e Big Ben",
+                "descrizione": "Sede del Parlamento britannico con la famosa torre dell’orologio.",
+                "lat": 51.4995,
+                "lng": -0.1248,
+                "img": "https://www.solotravel.it/wp-content/uploads/2013/12/Westminster-Big-Ben-Londra.gif"
+            },
+            {
+                "nome": "British Museum",
+                "descrizione": "Museo di arte e storia con collezioni internazionali.",
+                "lat": 51.5194,
+                "lng": -0.1270,
+                "img": "https://itinerariodiviaggio.com/wp-content/uploads/2017/06/ingresso-british-museum.jpeg"
+            },
+            {
+                "nome": "Tower of London",
+                "descrizione": "Storica fortezza e prigione medievale, casa dei gioielli della corona.",
+                "lat": 51.5081,
+                "lng": -0.0759,
+                "img": "https://media.istockphoto.com/id/1882637619/it/foto/tower-of-london-at-sunset-united-kingdom.jpg?s=612x612&w=0&k=20&c=Mfju86CG3-xlC-lN0sFCdt89fiWWa91wbg5zkcy3D64="
+            },
+            {
+                "nome": "Tate Modern",
+                "descrizione": "Museo d’arte moderna situato nella vecchia centrale elettrica di Bankside.",
+                "lat": 51.5076,
+                "lng": -0.0994,
+                "img": "https://www.domusweb.it/content/dam/domusweb/it/notizie/2016/06/15/nuova_tate_modern/domus-00-tate.jpg.foto.rmedium.jpg"
+            },
+            {
+                "nome": "Buckingham Palace",
+                "descrizione": "Residenza ufficiale della regina con il famoso cambio della guardia.",
+                "lat": 51.5014,
+                "lng": -0.1419,
+                "img": "https://cdn-media.italiani.it/site-londra/2017/09/buckingham-1000x600-1.jpg"
+            },
+            {
+                "nome": "Hyde Park",
+                "descrizione": "Grande parco urbano, ideale per passeggiate e eventi all’aperto.",
+                "lat": 51.5073,
+                "lng": -0.1657,
+                "img": "https://hydeparkinternational.uk/public/media/02072024130620-900x700-hyde2.png"
+            },
+            {
+                "nome": "Camden Market",
+                "descrizione": "Mercato animato famoso per artigianato, abbigliamento e cibo internazionale.",
+                "lat": 51.5416,
+                "lng": -0.1439,
+                "img": "https://d1bvpoagx8hqbg.cloudfront.net/originals/camden-market-47520dbb55c84f97aa7b73ba6d0196b4.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Roma",
+        "paese": "Italia",
+        "POI": [
+            {
+                "nome": "Colosseo",
+                "descrizione": "Antico anfiteatro romano famoso per i combattimenti tra gladiatori.",
+                "lat": 41.8902,
+                "lng": 12.4922,
+                "img": "https://cdn.studenti.stbm.it/images/2023/03/06/colosseo_600x400.jpeg"
+            },
+            {
+                "nome": "Pantheon",
+                "descrizione": "Tempio romano con la cupola più grande del mondo antico.",
+                "lat": 41.8986,
+                "lng": 12.4769,
+                "img": "https://blogabr.it/wp-content/uploads/2023/07/pantheon-di-roma.jpg"
+            },
+            {
+                "nome": "Fontana di Trevi",
+                "descrizione": "Famosa fontana barocca dove i visitatori lanciano monetine.",
+                "lat": 41.9009,
+                "lng": 12.4833,
+                "img": "https://www.raiscuola.rai.it/cropgd/900x520/dl/img/2023/10/31/1698764475752_1920X80%20FONTANA%20TREVI72.jpg"
+            },
+            {
+                "nome": "Piazza Navona",
+                "descrizione": "Piazza barocca con fontane famose e atmosfera vivace.",
+                "lat": 41.8992,
+                "lng": 12.4731,
+                "img": "https://www.viaggiatoridelgusto.it/wp-content/uploads/2024/02/piazza_navona_c_nicola_forenza.jpg"
+            },
+            {
+                "nome": "Musei Vaticani",
+                "descrizione": "Collezione immensa di arte e cultura della Santa Sede.",
+                "lat": 41.9065,
+                "lng": 12.4537,
+                "img": "https://michelangelobuonarrotietornato.com/wp-content/uploads/2018/04/biblioteca.jpg"
+            },
+            {
+                "nome": "Scalinata di Piazza di Spagna",
+                "descrizione": "Famosa scalinata barocca tra Piazza di Spagna e Trinità dei Monti.",
+                "lat": 41.9057,
+                "lng": 12.4823,
+                "img": "https://dimages2.gazzettaobjects.it/files/image_768_434/files/fp/uploads/2024/09/13/66e40e079fb3b.r_d.610-700-7179.jpeg"
+            },
+            {
+                "nome": "Foro Romano",
+                "descrizione": "Area archeologica centrale dell’antica Roma.",
+                "lat": 41.8925,
+                "lng": 12.4853,
+                "img": "https://img.freepik.com/foto-premium/antiche-rovine-di-un-foro-romano-o-foro-romano-all-alba-a-roma-italia-vista-dal-campidoglio_218319-4787.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Istanbul",
+        "paese": "Turchia",
+        "POI": [
+            {
+                "nome": "Santa Sofia",
+                "descrizione": "Ex basilica, moschea e oggi museo con mosaici bizantini.",
+                "lat": 41.0086,
+                "lng": 28.9802,
+                "img": "https://www.turchia.info/wp-content/uploads/sites/139/istanbul-aya-sofia-esterno.jpg"
+            },
+            {
+                "nome": "Moschea Blu",
+                "descrizione": "Celebre moschea con sei minareti e interni azzurri.",
+                "lat": 41.0054,
+                "lng": 28.9768,
+                "img": "https://cdn-imgix.headout.com/media/images/5183895b2e6980015e0ccbead4e812bb-22487-Istanbul-BlueMosqueGuidedTour-011.jpg?auto=format&w=588.6&h=331.2&q=90&fit=clip"
+            },
+            {
+                "nome": "Palazzo Topkapi",
+                "descrizione": "Antica residenza dei sultani ottomani con tesori imperiali.",
+                "lat": 41.0115,
+                "lng": 28.9833,
+                "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/13/ca/64/9b.jpg"
+            },
+            {
+                "nome": "Gran Bazaar",
+                "descrizione": "Mercato coperto con migliaia di negozi e prodotti artigianali.",
+                "lat": 41.0105,
+                "lng": 28.9680,
+                "img": "https://res.cloudinary.com/ddjuftfy2/image/upload/f_webp,c_fill/multitenacy/articles/2025-06-17-09-09-33-1685130cd784fa.webp"
+            },
+            {
+                "nome": "Basilica Cisterna",
+                "descrizione": "Antica cisterna sotterranea con colonne illuminate.",
+                "lat": 41.0082,
+                "lng": 28.9770,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/7a/df/f3/caption.jpg?w=800&h=800&s=1"
+            },
+            {
+                "nome": "Torre di Galata",
+                "descrizione": "Torre medievale con panorama sulla città vecchia.",
+                "lat": 41.0256,
+                "lng": 28.9744,
+                "img": "https://media1.thrillophilia.com/filestore/r18rrnv4kmos9g71xe3whkceuatl_View_of_Galata_Tower_c55d833c93.jpg?w=400&dpr=2"
+            },
+            {
+                "nome": "Ippodromo di Costantinopoli",
+                "descrizione": "Area storica con obelisco e colonne romane.",
+                "lat": 41.0076,
+                "lng": 28.9767,
+                "img": "https://64.media.tumblr.com/2c56479534c57e46698a4a7704636230/tumblr_mlg400OiEe1snp17yo1_640.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Antalya",
+        "paese": "Turchia",
+        "POI": [
+            {
+                "nome": "Porto di Antalya",
+                "descrizione": "Antico porto con ristoranti e bar sulla costa.",
+                "lat": 36.8841,
+                "lng": 30.7056,
+                "img": "https://media.istockphoto.com/id/1329387341/it/foto/porto-nel-centro-storico-di-antalya-o-kaleici-in-turchia.jpg?s=170667a&w=0&k=20&c=Y_-Dm9DTekbFL3zs1XtXpD2U6W9Ra19TsHYVptIHAxA="
+            },
+            {
+                "nome": "Città vecchia (Kaleiçi)",
+                "descrizione": "Centro storico con strade lastricate e architettura ottomana.",
+                "lat": 36.8859,
+                "lng": 30.7051,
+                "img": "https://media.tacdn.com/media/attractions-splice-spp-674x446/06/f2/9e/21.jpg"
+            },
+            {
+                "nome": "Museo di Antalya",
+                "descrizione": "Museo archeologico con reperti storici della regione.",
+                "lat": 36.8921,
+                "lng": 30.7133,
+                "img": "https://thumbs.dreamstime.com/b/museo-archeologico-di-antalya-turchia-settembre-il-%C3%A8-uno-dei-pi%C3%B9-grandi-musei-turchi-della-citt%C3%A0-193770356.jpg"
+            },
+            {
+                "nome": "Passeggiata lungo il mare di Konyaaltı",
+                "descrizione": "Spiaggia urbana lunga e luogo di relax.",
+                "lat": 36.8699,
+                "lng": 30.6486,
+                "img": "https://www.turchia.info/wp-content/uploads/sites/139/antalya-spiaggia.jpg"
+            },
+            {
+                "nome": "Cascate di Düden",
+                "descrizione": "Bellissime cascate con aree picnic vicine.",
+                "lat": 36.8973,
+                "lng": 30.7536,
+                "img": "https://cdn.getyourguide.com/image/format=auto,fit=crop,gravity=auto,quality=60,width=400,height=265,dpr=2/tour_img/50d0ec97163f2d6380cbd4b79d3ac2f8e8adad015b6c21092d61d18e895673d2.jpg"
+            },
+            {
+                "nome": "Hadrian's Gate",
+                "descrizione": "Porta romana ben conservata nell’antica città.",
+                "lat": 36.8860,
+                "lng": 30.7045,
+                "img": "https://guidetourism.net/wp-content/uploads/2022/11/asli-7.jpg"
+            },
+            {
+                "nome": "Moschea Yivli Minare",
+                "descrizione": "Moschea storica con minareto striato unico nel suo genere.",
+                "lat": 36.8849,
+                "lng": 30.7057,
+                "img": "https://media.istockphoto.com/id/2178570396/it/foto/quartiere-di-antalya-kalei%C3%A7i-minareto-yivli-e-case-portuali.jpg?s=612x612&w=0&k=20&c=cqcMyAE17RPWDkXXHd_YfLVXy5_xF8Tyixn_VWuBLZw="
+            }
+        ]
+    },
+    {
+        "citta": "Barcellona",
+        "paese": "Spagna",
+        "POI": [
+            {
+                "nome": "Sagrada Familia",
+                "descrizione": "Imponente basilica incompiuta di Gaudí, simbolo di Barcellona.",
+                "lat": 41.4036,
+                "lng": 2.1744,
+                "img": "https://www.immobiliare.it/news/app/uploads/2023/10/Quando-sar%C3%A0-finita-la-Sagrada-Familia.jpeg"
+            },
+            {
+                "nome": "Parc Güell",
+                "descrizione": "Parco colorato e creativo di Gaudí con viste panoramiche.",
+                "lat": 41.4145,
+                "lng": 2.1527,
+                "img": "https://media.tacdn.com/media/attractions-splice-spp-674x446/0b/25/bf/63.jpg"
+            },
+            {
+                "nome": "La Rambla",
+                "descrizione": "Famosa via pedonale piena di negozi, artisti e locali.",
+                "lat": 41.3818,
+                "lng": 2.1723,
+                "img": "https://d1bv4heaa2n05k.cloudfront.net/user-images/1490700991916/shutterstock-323369702_main_1490701004864.jpeg"
+            },
+            {
+                "nome": "Barri Gòtic",
+                "descrizione": "Centro storico con strade medievali e piazze affascinanti.",
+                "lat": 41.3833,
+                "lng": 2.1760,
+                "img": "https://media.istockphoto.com/id/482605468/it/foto/quartiere-gotico-di-barcellona.jpg?s=612x612&w=0&k=20&c=pTXsHNtZrDF6eZC_M-vxMIsd9kNsph0YVNkBb8mgPlc="
+            },
+            {
+                "nome": "Casa Batlló",
+                "descrizione": "Scultura architettonica di Gaudí in stile modernista.",
+                "lat": 41.3917,
+                "lng": 2.1649,
+                "img": "https://www.fascinatingspain.com/media/fascinatingspain/images/2023/05/09/20230509094115302986.jpg"
+            },
+            {
+                "nome": "Museu Picasso",
+                "descrizione": "Museo dedicato alle opere giovanili di Pablo Picasso.",
+                "lat": 41.3850,
+                "lng": 2.1804,
+                "img": "https://www.franciaturismo.net/wp-content/uploads/sites/4/parigi-museo-picasso-galleria.jpg"
+            },
+            {
+                "nome": "Montjuïc",
+                "descrizione": "Collina panoramica con forti, parchi e musei.",
+                "lat": 41.3636,
+                "lng": 2.1589,
+                "img": "https://sitgesluxuryrentals.com/wp-content/uploads/2024/07/Template-Blog-Photo-SLR-5-e1731682149242.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Amsterdam",
+        "paese": "Paesi Bassi",
+        "POI": [
+            {
+                "nome": "Museo di Van Gogh",
+                "descrizione": "Museo con la più grande collezione di opere di Van Gogh.",
+                "lat": 52.3584,
+                "lng": 4.8811,
+                "img": "https://cosediviaggio.it/wp-content/uploads/2021/07/van-gogh-museum-.jpg"
+            },
+            {
+                "nome": "Rijksmuseum",
+                "descrizione": "Museo nazionale con capolavori di Rembrandt e altri maestri.",
+                "lat": 52.3600,
+                "lng": 4.8852,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/15/eb/e2/vista-lateral.jpg?w=900&h=500&s=1"
+            },
+            {
+                "nome": "Casa di Anna Frank",
+                "descrizione": "Casa museo dedicata alla testimonianza di Anna Frank.",
+                "lat": 52.3752,
+                "lng": 4.8836,
+                "img": "https://media.tacdn.com/media/attractions-splice-spp-674x446/12/40/37/a5.jpg"
+            },
+            {
+                "nome": "Vondelpark",
+                "descrizione": "Grande parco cittadino, luogo di relax e cultura.",
+                "lat": 52.3580,
+                "lng": 4.8686,
+                "img": "https://i0.wp.com/blog.poferries.com/wp-content/uploads/2019/05/Vondelpark-Culture.jpg?resize=640%2C443&ssl=1"
+            },
+            {
+                "nome": "Mercato dei fiori galleggiante",
+                "descrizione": "Mercato unico di fiori lungo i canali.",
+                "lat": 52.3676,
+                "lng": 4.8946,
+                "img": "https://www.viagginews.com/wp-content/uploads/2019/03/amsterdam_iStock-588234508-min-600x400.jpg"
+            },
+            {
+                "nome": "Piazza Dam",
+                "descrizione": "Cuore storico di Amsterdam con il Palazzo Reale.",
+                "lat": 52.3731,
+                "lng": 4.8922,
+                "img": "https://www.dutchamsterdam.nl/i/aa/2023/12/dam-square-amsterdam-overview.jpg"
+            },
+            {
+                "nome": "Quartiere a luci rosse",
+                "descrizione": "Famoso quartiere storico con canali e vita notturna.",
+                "lat": 52.3740,
+                "lng": 4.8990,
+                "img": "https://www.italianradio.eu/wp-content/uploads/2019/04/tour_img-501798-145.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Milano",
+        "paese": "Italia",
+        "POI": [
+            {
+                "nome": "Duomo di Milano",
+                "descrizione": "Maestosa cattedrale gotica nel cuore della città.",
+                "lat": 45.4642,
+                "lng": 9.1900,
+                "img": "https://media.tacdn.com/media/attractions-splice-spp-674x446/06/73/08/c5.jpg"
+            },
+            {
+                "nome": "Galleria Vittorio Emanuele II",
+                "descrizione": "Elegante galleria commerciale con negozi e caffè storici.",
+                "lat": 45.4663,
+                "lng": 9.1905,
+                "img": "https://staticfanpage.akamaized.net/wp-content/uploads/sites/3/2016/11/galleria-vittorio-emanuele-ii-milan-may-2009.jpg"
+            },
+            {
+                "nome": "Castello Sforzesco",
+                "descrizione": "Fortezza storica con musei e spazi espositivi.",
+                "lat": 45.4700,
+                "lng": 9.1790,
+                "img": "https://www.mimag.it/wp-content/uploads/2015/04/Castello-Sforzesco-Sera-690x518.jpg"
+            },
+            {
+                "nome": "Teatro alla Scala",
+                "descrizione": "Famoso teatro d’opera riconosciuto a livello mondiale.",
+                "lat": 45.4674,
+                "lng": 9.1899,
+                "img": "https://image-tc.galaxy.tf/wijpeg-blh7rzok07o961p25gjaaywwr/teatro-alla-scala-6114856194-c56e50d264-o-copy-mito-festival-3-4cacdc_standard.jpg?crop=55%2C0%2C871%2C653"
+            },
+            {
+                "nome": "Parco Sempione",
+                "descrizione": "Ampio parco urbano vicino al Castello Sforzesco.",
+                "lat": 45.4715,
+                "lng": 9.1795,
+                "img": "https://www.repstatic.it/content/localirep/img/rep-milano/2023/09/21/200322838-ffc28be7-14fe-4c38-ab7d-9598df4ddd3b.jpg"
+            },
+            {
+                "nome": "Santa Maria delle Grazie",
+                "descrizione": "Chiesa celebre per l’Ultima Cena di Leonardo da Vinci.",
+                "lat": 45.4662,
+                "lng": 9.1705,
+                "img": "https://www.residencedesenzano.it/wp-content/uploads/2016/01/santa_maria_delle_grazie_milano.jpg"
+            },
+            {
+                "nome": "Navigli",
+                "descrizione": "Zona vivace di canali con ristoranti e vita notturna.",
+                "lat": 45.4500,
+                "lng": 9.1700,
+                "img": "https://www.milanoweekend.it/wp-content/uploads/2013/07/navigli-620x340.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Vienna",
+        "paese": "Austria",
+        "POI": [
+            {
+                "nome": "Palazzo di Schönbrunn",
+                "descrizione": "Residenza estiva degli Asburgo con splendidi giardini.",
+                "lat": 48.1845,
+                "lng": 16.3122,
+                "img": "https://www.schoenbrunn.at//fileadmin/content_schoenbrunn/Das_Schloss/Ehrenhof_Brunnen_West.jpg"
+            },
+            {
+                "nome": "Duomo di Santo Stefano",
+                "descrizione": "Cattedrale gotica nel centro storico di Vienna.",
+                "lat": 48.2082,
+                "lng": 16.3738,
+                "img": "https://www.cestee.it/images/34/34/73434-920w.webp"
+            },
+            {
+                "nome": "Museo di Storia dell'Arte",
+                "descrizione": "Ricca collezione di opere d'arte antica e classica.",
+                "lat": 48.2043,
+                "lng": 16.3612,
+                "img": "https://aws-tiqets-cdn.imgix.net/images/content/2ed4a01db7a64a05882f8431fcce891f.jpg?auto=format&fit=crop&q=75&w=900"
+            },
+            {
+                "nome": "Palazzo Belvedere",
+                "descrizione": "Complesso barocco con musei di arte moderna.",
+                "lat": 48.1918,
+                "lng": 16.3803,
+                "img": "https://www.civitatis.com/f/austria/viena/guia/palacio-belvedere-m.jpg"
+            },
+            {
+                "nome": "Rathaus (Municipio)",
+                "descrizione": "Imponente edificio neogotico sede del consiglio cittadino.",
+                "lat": 48.2080,
+                "lng": 16.3604,
+                "img": "https://www.austriavienna.info/wp-content/uploads/sites/40/vienna-municipio.jpg"
+            },
+            {
+                "nome": "Prater",
+                "descrizione": "Grande parco pubblico con ruota panoramica storica.",
+                "lat": 48.2169,
+                "lng": 16.3906,
+                "img": "https://img1.oastatic.com/img2/93186632/max/variant.jpg"
+            },
+            {
+                "nome": "Opera di Stato di Vienna",
+                "descrizione": "Famoso teatro d'opera con stagioni mondiali.",
+                "lat": 48.2028,
+                "lng": 16.3683,
+                "img": "https://www.viennapass.de/fileadmin/_processed_/0/9/csm__c__Wiener_Staatsoper___Michael_Poehn_91794fe919.png"
+            }
+        ]
+    },
+    {
+        "citta": "Berlino",
+        "paese": "Germania",
+        "POI": [
+            {
+                "nome": "Porta di Brandeburgo",
+                "descrizione": "Simbolo storico di Berlino e della riunificazione.",
+                "lat": 52.5163,
+                "lng": 13.3777,
+                "img": "https://kenzly.com/wp-content/uploads/2024/06/Brandenburg-Gate.jpg"
+            },
+            {
+                "nome": "Museo di Pergamo",
+                "descrizione": "Museo archeologico con collezioni antiche famose.",
+                "lat": 52.5212,
+                "lng": 13.3969,
+                "img": "https://i0.wp.com/thetravellingpetsitter.it/wp-content/uploads/2023/08/porta-ishtar.jpg?fit=800%2C504&ssl=1"
+            },
+            {
+                "nome": "Reichstag",
+                "descrizione": "Edificio del parlamento con cupola panoramica di vetro.",
+                "lat": 52.5186,
+                "lng": 13.3761,
+                "img": "https://www.berlin.de/binaries/asset/image_assets/6486153/source/1730809680/1000x500/"
+            },
+            {
+                "nome": "Isola dei Musei",
+                "descrizione": "Complesso di musei di fama mondiale nel centro storico.",
+                "lat": 52.5169,
+                "lng": 13.4018,
+                "img": "https://www.visitberlin.de/system/files/styles/visitberlin_content_image_medium_visitberlin_tablet_portrait_2x/private/image/Bodemuseum_c_Hohmuth-neg-04-10-791-016_DL_PPT_0.jpg.webp?itok=b9lUqCPf"
+            },
+            {
+                "nome": "Checkpoint Charlie",
+                "descrizione": "Ex posto di confine fra Berlino Est e Ovest durante la Guerra Fredda.",
+                "lat": 52.5076,
+                "lng": 13.3904,
+                "img": "https://media.istockphoto.com/id/1171793752/it/foto/checkpoint-charlie-a-berlino-germania.jpg?s=612x612&w=0&k=20&c=c0zNgXrAKBarP_fx0fs7vI8RN9JCZpistr6BwuKe2cU="
+            },
+            {
+                "nome": "Alexanderplatz",
+                "descrizione": "Piazza centrale con torre della televisione e negozi.",
+                "lat": 52.5218,
+                "lng": 13.4132,
+                "img": "https://travelmate.tech/media/images/cache/berlino_alexanderplatz_01_presentazione_jpg_500_282_cover_70.jpg"
+            },
+            {
+                "nome": "Gedenkstätte Berliner Mauer",
+                "descrizione": "Memoriale del Muro di Berlino con tratti conservati.",
+                "lat": 52.5351,
+                "lng": 13.3903,
+                "img": "https://www.berlin.de/binaries/asset/image_assets/9644956/source/1746789298/1000x500/"
+            }
+        ]
+    },
+    {
+        "citta": "Madrid",
+        "paese": "Spagna",
+        "POI": [
+            {
+                "nome": "Palazzo Reale di Madrid",
+                "descrizione": "Magnifico palazzo reale e sede cerimoniale della monarchia.",
+                "lat": 40.4179,
+                "lng": -3.7143,
+                "img": "https://cdn-imgix.headout.com/tour/19316/TOUR-IMAGE/44cba0c8-aef2-4477-88a8-4c10d0b98417-10403-madrid-fast-track-tickets-to-royal-palace-03.jpg?auto=format&w=702.4499999999999&h=401.4&q=90&ar=7%3A4&crop=faces&fit=crop"
+            },
+            {
+                "nome": "Museo del Prado",
+                "descrizione": "Museo d'arte con capolavori di Velázquez e Goya.",
+                "lat": 40.4138,
+                "lng": -3.6921,
+                "img": "https://viaggioamadrid.it/wp-content/uploads/2018/02/museo-del-prado-810x454.jpg"
+            },
+            {
+                "nome": "Parco del Retiro",
+                "descrizione": "Grande parco cittadino con laghetto e monumenti.",
+                "lat": 40.4154,
+                "lng": -3.6844,
+                "img": "https://viaggioamadrid.it/wp-content/uploads/2018/01/Parque-del-Retiro.jpg"
+            },
+            {
+                "nome": "Plaza Mayor",
+                "descrizione": "Storica piazza rettangolare con ristoranti e mercati.",
+                "lat": 40.4154,
+                "lng": -3.7074,
+                "img": "https://www.esmadrid.com/sites/default/files/styles/content_type_full/public/recursosturisticos/infoturistica/PlazaMayoBarea_1404213325.208.jpg?itok=Dq_0ZkPP"
+            },
+            {
+                "nome": "Mercato di San Miguel",
+                "descrizione": "Mercato coperto gourmet con gastronomia spagnola.",
+                "lat": 40.4153,
+                "lng": -3.7097,
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mercado_de_San_Miguel_2025.jpg/960px-Mercado_de_San_Miguel_2025.jpg"
+            },
+            {
+                "nome": "Museo Reina Sofia",
+                "descrizione": "Museo di arte moderna con opere di Picasso e Dalí.",
+                "lat": 40.4086,
+                "lng": -3.6947,
+                "img": "https://media.tacdn.com/media/attractions-splice-spp-674x446/07/ad/19/79.jpg"
+            },
+            {
+                "nome": "Gran Vía",
+                "descrizione": "Famosa strada dello shopping e intrattenimento.",
+                "lat": 40.4205,
+                "lng": -3.7058,
+                "img": "https://viaggioamadrid.it/wp-content/uploads/2018/01/gran-via.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Venezia",
+        "paese": "Italia",
+        "POI": [
+            {
+                "nome": "Piazza San Marco",
+                "descrizione": "Piazza principale con la basilica omonima e il campanile.",
+                "lat": 45.4340,
+                "lng": 12.3386,
+                "img": "https://www.venicelink.com/files/styles/flexslider_full/public/images/products/piazza-san-marco-basilica-e-pala-doro-guided-tour-1.jpg?itok=zIJNb83D"
+            },
+            {
+                "nome": "Basilica di San Marco",
+                "descrizione": "Magnifico esempio di architettura bizantina.",
+                "lat": 45.4341,
+                "lng": 12.3399,
+                "img": "https://italy4.me/wp-content/uploads/2022/07/Basilica-di-San-Marco-Venice.jpg"
+            },
+            {
+                "nome": "Palazzo Ducale",
+                "descrizione": "Palazzo storico sede del potere veneziano.",
+                "lat": 45.4336,
+                "lng": 12.3390,
+                "img": "https://tourismmedia.italia.it/is/image/mitur/20220517092707-palazzo-ducale-venezia-veneto-shutterstock-1259602876?wid=850&hei=500&fit=constrain,1&fmt=webp"
+            },
+            {
+                "nome": "Ponte di Rialto",
+                "descrizione": "Ponte più antico e iconico che attraversa il Canal Grande.",
+                "lat": 45.4380,
+                "lng": 12.3357,
+                "img": "https://www.10cose.it/wp-content/uploads/2016/05/ponti-venezia-696x464.jpg"
+            },
+            {
+                "nome": "Canal Grande",
+                "descrizione": "Principale canale di Venezia, costeggiato da palazzi storici.",
+                "lat": 45.4397,
+                "lng": 12.3325,
+                "img": "https://cdn-media.italiani.it/site-venezia/2017/04/27281419852_1e4aed123b_b.jpg"
+            },
+            {
+                "nome": "Teatro La Fenice",
+                "descrizione": "Storico teatro d'opera di fama mondiale.",
+                "lat": 45.4349,
+                "lng": 12.3358,
+                "img": "https://www.softpowerclub.org/wp-content/uploads/2020/08/la_fenice.jpg"
+            },
+            {
+                "nome": "Isola di Murano",
+                "descrizione": "Isola famosa per la produzione del vetro artistico.",
+                "lat": 45.4585,
+                "lng": 12.3560,
+                "img": "https://tourismmedia.italia.it/is/image/mitur/20220505105802-vista-aerea-dellisola-di-murano-veneto-shutterstock-1149797750?wid=850&hei=500&fit=constrain,1&fmt=webp"
+            }
+        ]
+    },
+    {
+        "citta": "Praga",
+        "paese": "Repubblica Ceca",
+        "POI": [
+            {
+                "nome": "Castello di Praga",
+                "descrizione": "Antica fortezza dominante la città, patrimonio dell’UNESCO.",
+                "lat": 50.0903,
+                "lng": 14.4006,
+                "img": "https://www.finestresullarte.info/rivista/immagini/2021/fn/castello-di-praga-1.jpg"
+            },
+            {
+                "nome": "Ponte Carlo",
+                "descrizione": "Iconico ponte medievale con statue barocche.",
+                "lat": 50.0865,
+                "lng": 14.4114,
+                "img": "https://img.static-kl.com/images/media/B618FAB8-A1B6-41E8-AE8EAB641D82CAB8"
+            },
+            {
+                "nome": "Piazza della Città Vecchia",
+                "descrizione": "Piazza storica con orologio astronomico.",
+                "lat": 50.0870,
+                "lng": 14.4208,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/3b/6f/9e/caption.jpg?w=500&h=500&s=1"
+            },
+            {
+                "nome": "Cattedrale di San Vito",
+                "descrizione": "Magnifica cattedrale gotica all’interno del castello.",
+                "lat": 50.0902,
+                "lng": 14.4007,
+                "img": "https://verticalidalmondo.wordpress.com/wp-content/uploads/2019/01/shorty-sw-prague-castle-rep.-ceca.png?w=618&h=769"
+            },
+            {
+                "nome": "Municipio della Città Vecchia",
+                "descrizione": "Sede dell’orologio astronomico e punto d’incontro.",
+                "lat": 50.0875,
+                "lng": 14.4203,
+                "img": "https://it.freetourpraga.com/wp-content/uploads/2019/01/la-citta-vecchia-di-praga.jpg"
+            },
+            {
+                "nome": "Vyšehrad",
+                "descrizione": "Storica fortezza con bellissime viste e parco.",
+                "lat": 50.0616,
+                "lng": 14.4147,
+                "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlaqQKj32pFXvTV95ipfDdW8ZTXcN3vk1m3g&s"
+            },
+            {
+                "nome": "Museo Nazionale di Praga",
+                "descrizione": "Edificio monumentale con esposizioni storiche e artistiche.",
+                "lat": 50.0811,
+                "lng": 14.4305,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/b9/0d/ea/narodni-muzeum.jpg?w=900&h=500&s=1"
+            }
+        ]
+    },
+    {
+        "citta": "Dublino",
+        "paese": "Irlanda",
+        "POI": [
+            {
+                "nome": "Trinity College e il Libro di Kells",
+                "descrizione": "Università storica con celebre biblioteca e manoscritto medievale.",
+                "lat": 53.3441,
+                "lng": -6.2675,
+                "img": "https://thumbs.dreamstime.com/b/scaffale-per-libri-e-sculture-dentro-la-vecchia-biblioteca-trinity-college-dublino-irlanda-luglio-che-%C3%A8-famosa-il-libro-di-kells-142170032.jpg"
+            },
+            {
+                "nome": "Castello di Dublino",
+                "descrizione": "Fortezza e sede governativa dal XII secolo.",
+                "lat": 53.3438,
+                "lng": -6.2675,
+                "img": "https://destinazioneirlandauk.com/wp-content/uploads/2021/02/dublin-1049427_960_720.jpg?w=960"
+            },
+            {
+                "nome": "Cattedrale di San Patrizio",
+                "descrizione": "Imponente cattedrale gotica dedicata al santo patrono.",
+                "lat": 53.3393,
+                "lng": -6.2715,
+                "img": "https://www.irlandaperitaliani.it/wp-content/uploads/2023/01/cattedrale-san-patrizio-dublino-esterno.png"
+            },
+            {
+                "nome": "Guinness Storehouse",
+                "descrizione": "Museo interattivo della famosa birra irlandese.",
+                "lat": 53.3419,
+                "lng": -6.2869,
+                "img": "https://preview.redd.it/lx2zp4rsfbp71.jpg?auto=webp&s=7cd140811719191c699e279615de75768ea1fcb2"
+            },
+            {
+                "nome": "Temple Bar",
+                "descrizione": "Quartiere vivace noto per pub, musica e cultura.",
+                "lat": 53.3450,
+                "lng": -6.2639,
+                "img": "https://www.irlandando.it/wp-content/uploads/sites/13/temple-bar-natale.jpg"
+            },
+            {
+                "nome": "Phoenix Park",
+                "descrizione": "Ampio parco urbano con zoo e monumenti.",
+                "lat": 53.3558,
+                "lng": -6.3296,
+                "img": "https://thumbs.dreamstime.com/b/dublin-republic-ireland-wellington-monument-irish-leacht-wellington-sometimes-wellington-testimonial-obelisk-285542921.jpg"
+            },
+            {
+                "nome": "National Gallery of Ireland",
+                "descrizione": "Collezione d'arte irlandese e internazionale.",
+                "lat": 53.3417,
+                "lng": -6.2603,
+                "img": "https://www.nationalgallery.ie/sites/default/files/styles/content_hero/public/nationalgallery-architecture-merrionsquare-dargan.jpg?itok=MIvmyKVv&cache-buster=8c2b5ed3a7&coords_hash=27d446055b"
+            }
+        ]
+    },
+    {
+        "citta": "Monaco di Baviera",
+        "paese": "Germania",
+        "POI": [
+            {
+                "nome": "Marienplatz",
+                "descrizione": "Piazza centrale con Municipio e orologio carillon.",
+                "lat": 48.1374,
+                "lng": 11.5755,
+                "img": "https://www.monacodibaviera.org/wp-content/uploads/2023/12/neues-rathaus-nuovo-municipio-monaco-di-baviera-2.webp"
+            },
+            {
+                "nome": "Palazzo di Nymphenburg",
+                "descrizione": "Residenza estiva barocca con grandi giardini.",
+                "lat": 48.1584,
+                "lng": 11.5031,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/8a/e0/fa/the-palace-outside-view.jpg?w=900&h=500&s=1"
+            },
+            {
+                "nome": "Englischer Garten",
+                "descrizione": "Parco cittadino più grande d'Europa con laghi e birrerie.",
+                "lat": 48.1619,
+                "lng": 11.6036,
+                "img": "https://www.marienplatz-muenchen.de/wp-content/uploads/2019/06/muenchen-englischer-garten-2863483_pix.jpg"
+            },
+            {
+                "nome": "Deutsches Museum",
+                "descrizione": "Museo della scienza e tecnologia di fama mondiale.",
+                "lat": 48.1302,
+                "lng": 11.5810,
+                "img": "https://cdn.getyourguide.com/img/tour/8e31a38d4d4a694993fefc30fc7ef142fded423fb04c42d8469d3cda1503d640.jpg/145.jpg"
+            },
+            {
+                "nome": "Hofbräuhaus",
+                "descrizione": "Storica birreria tradizionale bavarese.",
+                "lat": 48.1376,
+                "lng": 11.5797,
+                "img": "https://www.germania.info/wp-content/uploads/sites/69/hofbrauhaus.jpg"
+            },
+            {
+                "nome": "Olympiapark",
+                "descrizione": "Parco costruito per le Olimpiadi del 1972 con torre panoramica.",
+                "lat": 48.1750,
+                "lng": 11.5539,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/8d/7f/59/olympiapark-von-oben.jpg?w=900&h=500&s=1"
+            },
+            {
+                "nome": "Viktualienmarkt",
+                "descrizione": "Mercato alimentare all'aperto con prodotti locali.",
+                "lat": 48.1351,
+                "lng": 11.5760,
+                "img": "https://theabroadguide.com/wp-content/uploads/2025/06/1_munich-vegetarian-viktualienmarkt-tasting-tour-in-german.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Atene",
+        "paese": "Grecia",
+        "POI": [
+            {
+                "nome": "Acropoli",
+                "descrizione": "Complesso archeologico con il Partenone, simbolo della Grecia antica.",
+                "lat": 37.9715,
+                "lng": 23.7267,
+                "img": "https://www.storico.org/IMMAGINI/prime_civilta/acropoli_atene5.jpg"
+            },
+            {
+                "nome": "Museo dell'Acropoli",
+                "descrizione": "Museo moderno con reperti archeologici dell'Acropoli.",
+                "lat": 37.9681,
+                "lng": 23.7283,
+                "img": "https://img.smartify.org/be-TgthHgn7uqw6uatgnCN-HZRUUw-y6TCeseNhzfg8/resize:fill:0:496:0:0/gravity:fp:0.5:0.5/format:jpg/czM6Ly9zbWFydGlmeS1tZWRpYS92ZW51ZV9hY3JvcG9saXNtdXNldW0vTGRBUGo4SGFaemJFVkNEVTJjQUYuanBn.jpg?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vaW1nLnNtYXJ0aWZ5Lm9yZy9iZS1UZ3RoSGduN3VxdzZ1YXRnbkNOLUhaUlVVdy15NlRDZXNlTmh6Zmc4L3Jlc2l6ZTpmaWxsOjA6NDk2OjA6MC9ncmF2aXR5OmZwOjAuNTowLjUvZm9ybWF0OmpwZy9jek02THk5emJXRnlkR2xtZVMxdFpXUnBZUzkyWlc1MVpWOWhZM0p2Y0c5c2FYTnRkWE5sZFcwdlRHUkJVR280U0dGYWVtSkZWa05FVlRKalFVWXVhbkJuLmpwZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc1NDA5MjgwMH0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzUyNzk2ODAwfX19XX0_&Signature=Ot8jOvSuYFa4X45QPZYCv447ND7zPs1xuU6QBRh2pvSdjcSfIrIDwYwmUI-qfIx1ktIoA3~VFsNnEILmunkYd8ZMhAiPDSEUT1MUe5oRck6wqLPeTLJm73gzA1XqufVWQwpjfvrGcKqyQXOqHo0yfJDr3~jU6ft7TuH1yxywYlWK0ynq9cn2VFiKEIrsot4PqzbjNI4~ZrBqx~kBBgdJWcSi9M0KF2eOcxEKsZ-TFUkDwiEDXvmfiIzYV4yPF-2xQfYxYHAgD77XrPv1OjoAeSdeNzXptYE7SR1Eo-8xr-HGH-uVbxSZjsCXklmpJX-I5x0bXklaBqOk8TZhjYWCqw__&Key-Pair-Id=K2TK72C9H46KK2"
+            },
+            {
+                "nome": "Plaka",
+                "descrizione": "Quartiere storico con strade pittoresche e negozi artigianali.",
+                "lat": 37.9752,
+                "lng": 23.7280,
+                "img": "https://media.timeout.com/images/106254999/750/422/image.jpg"
+            },
+            {
+                "nome": "Agora di Atene",
+                "descrizione": "Antica piazza mercato della città, cuore politico e sociale.",
+                "lat": 37.9755,
+                "lng": 23.7223,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/b8/52/83/caption.jpg?w=800&h=400&s=1"
+            },
+            {
+                "nome": "Monastiraki",
+                "descrizione": "Zona vivace nota per mercati e vita notturna.",
+                "lat": 37.9757,
+                "lng": 23.7208,
+                "img": "https://greektraveltellers.com/images/Blog/Monastiraki%20guide/Monastiraki-guide-and-things-to-do-at-night-A-for-Athens.jpg"
+            },
+            {
+                "nome": "Tempio di Zeus Olimpio",
+                "descrizione": "Resti imponenti del più grande tempio della Grecia antica.",
+                "lat": 37.9696,
+                "lng": 23.7336,
+                "img": "https://www.museionline.info/templates/yootheme/cache/70/tzrusollimpo-703eb1e4.jpeg"
+            },
+            {
+                "nome": "Monte Licabetto",
+                "descrizione": "Collina con vista panoramica su Atene e sul mare.",
+                "lat": 37.9890,
+                "lng": 23.7472,
+                "img": "https://media.istockphoto.com/id/1699054514/it/foto/vista-del-monte-licabetto-dalla-collina-dellacropoli-ad-atene-grecia.jpg?s=612x612&w=0&k=20&c=Jxh2-h4fITgUpH3PBTYzMaxGE_dveOrod-FGclFKGN8="
+            }
+        ]
+    },
+    {
+        "citta": "Budapest",
+        "paese": "Ungheria",
+        "POI": [
+            {
+                "nome": "Castello di Buda",
+                "descrizione": "Grande complesso storico con musei e vista sul Danubio.",
+                "lat": 47.4969,
+                "lng": 19.0399,
+                "img": "https://viaggibudapest.it/wp-content/uploads/2019/10/castello-budapest-1.jpg"
+            },
+            {
+                "nome": "Parlamento Ungherese",
+                "descrizione": "Maestoso edificio neogotico sul fiume Danubio.",
+                "lat": 47.5077,
+                "lng": 19.0456,
+                "img": "https://thumbs.dreamstime.com/b/budapest-34359199.jpg"
+            },
+            {
+                "nome": "Bastione dei Pescatori",
+                "descrizione": "Terrazza panoramica con torri romantiche nel quartiere di Buda.",
+                "lat": 47.5023,
+                "lng": 19.0344,
+                "img": "https://worldcitytrail.com/wp-content/uploads/2024/11/Fishermans-Bastion-5.jpg"
+            },
+            {
+                "nome": "Bagni Széchenyi",
+                "descrizione": "Grande complesso termale storico con piscine all'aperto.",
+                "lat": 47.5200,
+                "lng": 19.0830,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/59/e7/d7/caption.jpg?w=800&h=400&s=1"
+            },
+            {
+                "nome": "Ponte delle Catene",
+                "descrizione": "Iconico ponte che collega Buda e Pest.",
+                "lat": 47.4980,
+                "lng": 19.0450,
+                "img": "https://www.fortloc.com/destinations/images/budapest.webp"
+            },
+            {
+                "nome": "Piazza degli Eroi",
+                "descrizione": "Piazza monumentale dedicata alla storia ungherese.",
+                "lat": 47.5145,
+                "lng": 19.0773,
+                "img": "https://media-cdn.sygictraveldata.com/media/800x600/612664395a40232133447d33247d3832363130363135"
+            },
+            {
+                "nome": "Cattedrale di Santo Stefano",
+                "descrizione": "Imponente chiesa barocca nel centro di Budapest.",
+                "lat": 47.5009,
+                "lng": 19.0537,
+                "img": "https://dynamic-media.tacdn.com/media/photo-o/2f/af/a1/61/caption.jpg?w=700&h=500&s=1"
+            }
+        ]
+    },
+    {
+        "citta": "Lisbona",
+        "paese": "Portogallo",
+        "POI": [
+            {
+                "nome": "Torre di Belém",
+                "descrizione": "Torre fortificata sul fiume Tago, simbolo di Lisbona.",
+                "lat": 38.6916,
+                "lng": -9.2154,
+                "img": "https://www.civitatis.com/f/portugal/lisboa/paseo-barco-belem-grid.jpg"
+            },
+            {
+                "nome": "Monastero dos Jerónimos",
+                "descrizione": "Complesso monastico con splendida architettura manuelina.",
+                "lat": 38.6970,
+                "lng": -9.2063,
+                "img": "https://cdn.visitportugal.com/sites/default/files/styles/destinos_galeria/public/mediateca/Lisboa-Jeronimos-JoaoHenriques-Amatar-Visit.jpg?itok=9VO6lZn5"
+            },
+            {
+                "nome": "Castello di São Jorge",
+                "descrizione": "Fortezza moresca che domina la città dall'alto.",
+                "lat": 38.7139,
+                "lng": -9.1335,
+                "img": "https://www.costacrociere.it/content/dam/costa/costa-magazine/articles-magazine/heritage/sao-jorge-castle/costruzione-architettura_m.jpg.image.694.390.low.jpg"
+            },
+            {
+                "nome": "Piazza del Commercio",
+                "descrizione": "Grande piazza sul fiume usata per eventi e passeggiate.",
+                "lat": 38.7071,
+                "lng": -9.1368,
+                "img": "https://lisboacamping.com/wp-content/uploads/2020/03/24a47f116ecc98f0ddee8aee229406f7-your-favorite-favorite-things.jpg"
+            },
+            {
+                "nome": "Quartiere Alfama",
+                "descrizione": "Antico quartiere con vicoli stretti e musica fado.",
+                "lat": 38.7137,
+                "lng": -9.1310,
+                "img": "https://lisboacamping.com/wp-content/uploads/2020/03/o-que-voce-nao-pode-deixar-de-fazer-em-alfama-lisboa-dani-noce-destaque-960x625-1.jpg"
+            },
+            {
+                "nome": "Elevador de Santa Justa",
+                "descrizione": "Ascensore in stile neogotico con vista panoramica.",
+                "lat": 38.7130,
+                "lng": -9.1394,
+                "img": "https://img1.advisor.travel/555x465px-Santa_Justa_Lift_34.jpg"
+            },
+            {
+                "nome": "Museo Nazionale Azulejo",
+                "descrizione": "Museo dedicato alle famose piastrelle portoghesi.",
+                "lat": 38.7516,
+                "lng": -9.1485,
+                "img": "https://cdn-imgix.headout.com/media/images/3c9f395ba103374aa7fa941f3d9134c1-19864-Lisbon-National-Tile-Museum-01.jpg?auto=format&w=900&h=562.5&q=90&ar=16%3A10&crop=faces%2Ccenter&fit=crop"
+            }
+        ]
+    },
+    {
+        "citta": "Stoccolma",
+        "paese": "Svezia",
+        "POI": [
+            {
+                "nome": "Palazzo Reale di Stoccolma",
+                "descrizione": "Residenza ufficiale della famiglia reale svedese.",
+                "lat": 59.3266,
+                "lng": 18.0724,
+                "img": "https://ternioggi.it//wp-content/uploads/2012/07/palazzo-reale-stoccolma.jpg"
+            },
+            {
+                "nome": "Gamla Stan",
+                "descrizione": "Centro storico medievale con strade acciottolate.",
+                "lat": 59.3251,
+                "lng": 18.0712,
+                "img": "https://media.istockphoto.com/id/1127859523/photo/stortorget-square-in-stockholm-old-town-sweden.jpg?s=612x612&w=0&k=20&c=VPGNnaLU6Vl90K_xQpFZ_CfDarShRbXF3hJ4gpMMdWQ="
+            },
+            {
+                "nome": "Museo Vasa",
+                "descrizione": "Museo navale con una nave da guerra del XVII secolo conservata.",
+                "lat": 59.3275,
+                "lng": 18.0917,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/2e/17/99/smtm.jpg?w=900&h=500&s=1"
+            },
+            {
+                "nome": "Skansen",
+                "descrizione": "Museo all'aperto con ricostruzioni di villaggi tradizionali.",
+                "lat": 59.3278,
+                "lng": 18.0864,
+                "img": "https://cdn.generazioneviaggio.it/2020/04/skansen-museum-stockholm.jpg"
+            },
+            {
+                "nome": "City Hall",
+                "descrizione": "Iconico Municipio dove si svolge il Nobel Banquet.",
+                "lat": 59.3275,
+                "lng": 18.0580,
+                "img": "https://www.sf.gov/image/sunset-over-city-hall"
+            },
+            {
+                "nome": "Monteliusvägen",
+                "descrizione": "Sentiero panoramico con viste sulla città e sul lago.",
+                "lat": 59.3272,
+                "lng": 18.0433,
+                "img": "https://media.istockphoto.com/id/1314099024/it/foto/skyline-della-citt%C3%A0-vecchia-di-stoccolma-paesaggio-urbano-della-svezia.jpg?s=170667a&w=0&k=20&c=_P6-3dFNKy_vYWdzoirkJUrjRILqWAg9DymMqSZ59F4="
+            },
+            {
+                "nome": "Museo Moderno",
+                "descrizione": "Collezioni di arte moderna e contemporanea.",
+                "lat": 59.3269,
+                "lng": 18.0706,
+                "img": "https://navicup.com//upload/5158/0/100527/67ceaf4d7872b.png"
+            }
+        ]
+    },
+    {
+        "citta": "Copenaghen",
+        "paese": "Danimarca",
+        "POI": [
+            {
+                "nome": "Nyhavn",
+                "descrizione": "Porticciolo animato famoso per le case colorate e i locali.",
+                "lat": 55.6803,
+                "lng": 12.5900,
+                "img": "https://media-cdn.tripadvisor.com/media/photo-s/0d/27/9b/5b/nyhavn.jpg"
+            },
+            {
+                "nome": "Giardini di Tivoli",
+                "descrizione": "Storico parco divertimenti nel centro cittadino.",
+                "lat": 55.6735,
+                "lng": 12.5681,
+                "img": "https://media.tacdn.com/media/attractions-splice-spp-674x446/0c/0d/91/b6.jpg"
+            },
+            {
+                "nome": "Statua della Sirenetta",
+                "descrizione": "Icona della città ispirata alla fiaba di Andersen.",
+                "lat": 55.6929,
+                "lng": 12.5995,
+                "img": "https://static2-viaggi.corriereobjects.it/wp-content/uploads/2013/12/14-copenhagen-sirenetta.jpg?v=1434223610"
+            },
+            {
+                "nome": "Castello di Rosenborg",
+                "descrizione": "Castello rinascimentale con i gioielli della corona danese.",
+                "lat": 55.6855,
+                "lng": 12.5772,
+                "img": "https://q-xx.bstatic.com/xdata/images/landmark/608x352/255373.webp?k=a937c3c04149cd0c0bd035be55db9660af4d5cf7cc72dbc6c6c6a5264acce1f8&o="
+            },
+            {
+                "nome": "Palazzo di Amalienborg",
+                "descrizione": "Residenza ufficiale della famiglia reale danese.",
+                "lat": 55.6838,
+                "lng": 12.5933,
+                "img": "https://www.turismoweekend.com/wp-content/uploads/2024/12/Palazzo-di-Amalienborg.jpeg"
+            },
+            {
+                "nome": "Strøget",
+                "descrizione": "Lunga via pedonale di negozi e caffè.",
+                "lat": 55.6785,
+                "lng": 12.5770,
+                "img": "https://static2-viaggi.corriereobjects.it/wp-content/uploads/2024/07/11_Copenaghen_Stoghet_iStock.jpg.webp?v=1720528423"
+            },
+            {
+                "nome": "Museo Nazionale di Danimarca",
+                "descrizione": "Museo sulla storia e cultura danese.",
+                "lat": 55.6750,
+                "lng": 12.5713,
+                "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/12/28/f8/bf.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Varsavia",
+        "paese": "Polonia",
+        "POI": [
+            {
+                "nome": "Castello Reale di Varsavia",
+                "descrizione": "Residenza storica dei monarchi polacchi.",
+                "lat": 52.2475,
+                "lng": 21.0166,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/0a/95/f6/zamek-krolewski.jpg?w=900&h=500&s=1"
+            },
+            {
+                "nome": "Piazza del Mercato della Città Vecchia",
+                "descrizione": "Piazza pittoresca con caffè e ristoranti.",
+                "lat": 52.2499,
+                "lng": 21.0120,
+                "img": "https://t4.ftcdn.net/jpg/00/97/11/33/360_F_97113382_uF2ynRXa4ESU1XcenzxrUc3y8Yf6OTq9.jpg"
+            },
+            {
+                "nome": "Parco Łazienki",
+                "descrizione": "Grande parco con palazzo sull'acqua e monumento a Chopin.",
+                "lat": 52.2140,
+                "lng": 21.0369,
+                "img": "https://tourism.com.de/wp-content/uploads/2021/11/post-430662-61930b2a78381.webp"
+            },
+            {
+                "nome": "Museo della Rivolta di Varsavia",
+                "descrizione": "Memoriale della rivolta del 1944.",
+                "lat": 52.2375,
+                "lng": 21.0020,
+                "img": "https://alliayeraquiahora.wordpress.com/wp-content/uploads/2016/10/museo-levantamiento.jpg?w=748"
+            },
+            {
+                "nome": "Palazzo della Cultura e della Scienza",
+                "descrizione": "Edificio alto in stile sovietico, simbolo di Varsavia.",
+                "lat": 52.2319,
+                "lng": 21.0067,
+                "img": "https://www.safestay.com/wp-content/uploads/2024/09/travel-to-poland-aspect-ratio-750-550.jpg"
+            },
+            {
+                "nome": "Centro Storico",
+                "descrizione": "Area ricostruita dopo la Seconda guerra mondiale, patrimonio UNESCO.",
+                "lat": 52.2477,
+                "lng": 21.0128,
+                "img": "https://img-api.cloud.mediaset.net/api/images/kn/v1/image_main/800/600/60893260?r=5"
+            },
+            {
+                "nome": "Museo Nazionale di Varsavia",
+                "descrizione": "Museo con collezioni d'arte polacca e internazionale.",
+                "lat": 52.2343,
+                "lng": 21.0041,
+                "img": "https://thumbs.dreamstime.com/b/museo-nazionale-muzeum-narodowe-facciata-principale-e-complessa-del-sud-vista-da-un-parco-di-ksiazecem-nel-distretto-srodmiescie-247886849.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Cracovia",
+        "paese": "Polonia",
+        "POI": [
+            {
+                "nome": "Piazza del Mercato",
+                "descrizione": "Grande piazza medievale cuore della città.",
+                "lat": 50.0614,
+                "lng": 19.9372,
+                "img": "https://plikimpi.krakow.pl/zalacznik/249792/4.jpg"
+            },
+            {
+                "nome": "Wawel",
+                "descrizione": "Residenza reale con cattedrale e castello storico.",
+                "lat": 50.0544,
+                "lng": 19.9350,
+                "img": "https://img-fotki.yandex.ru/get/6523/266069791.62/0_104fbc_e73a7327_XL.jpg"
+            },
+            {
+                "nome": "Quartiere Ebraico Kazimierz",
+                "descrizione": "Zona storica con sinagoghe e vita culturale.",
+                "lat": 50.0492,
+                "lng": 19.9453,
+                "img": "https://www.vivicracovia.it/images/vivicracovia/kazimierz/kazimierz.jpg"
+            },
+            {
+                "nome": "Collegium Maius",
+                "descrizione": "Antico edificio universitario con musei.",
+                "lat": 50.0608,
+                "lng": 19.9354,
+                "img": "https://media.istockphoto.com/id/545999708/es/foto/jagiellon-university-collegium-novum-cracovia-polonia.jpg?s=612x612&w=0&k=20&c=fKGNNOUH-Q47dx8fj2OZSm1gB4LAERNX1wxSB2qxcH4="
+            },
+            {
+                "nome": "Fabbrica di Schindler",
+                "descrizione": "Museo sulla storia della Seconda guerra mondiale.",
+                "lat": 50.0564,
+                "lng": 19.9459,
+                "img": "https://r-xx.bstatic.com/xdata/images/xphoto/800x800/311561745.jpg?k=74e87abb2a8d08d1b06031a3af3852ffb7b8e05aa750c1359d39c34ce6351d97&o="
+            },
+            {
+                "nome": "Barbacane di Cracovia",
+                "descrizione": "Fortezza medievale restaurata.",
+                "lat": 50.0579,
+                "lng": 19.9363,
+                "img": "https://worldcitytrail.com/wp-content/uploads/2024/12/Krakow-Barbican-1.jpg"
+            },
+            {
+                "nome": "Chiesa di Santa Maria",
+                "descrizione": "Chiesa gotica con altare ligneo di Veit Stoss.",
+                "lat": 50.0612,
+                "lng": 19.9375,
+                "img": "https://www.tourdicracovia.it/wp-content/uploads/2013/05/Cracovia-centro-.png"
+            }
+        ]
+    },
+    {
+        "citta": "Francoforte",
+        "paese": "Germania",
+        "POI": [
+            {
+                "nome": "Römerberg",
+                "descrizione": "Piazza storica con case a graticcio e municipio antichissimo.",
+                "lat": 50.1103,
+                "lng": 8.6821,
+                "img": "https://img.freepik.com/foto-premium/piazza-della-citta-vecchia-romerberg-nel-centro-di-francoforte-in-germania_255553-4948.jpg"
+            },
+            {
+                "nome": "Museo Städel",
+                "descrizione": "Museo d'arte con opere dal Medioevo al contemporaneo.",
+                "lat": 50.1099,
+                "lng": 8.6720,
+                "img": "https://media.tourispo.com/images/ecu/entity/e_sight/sight_staedel-museum-frankfurt_n73209-170010-2_l.jpg"
+            },
+            {
+                "nome": "Palmengarten",
+                "descrizione": "Grande giardino botanico in centro città.",
+                "lat": 50.1206,
+                "lng": 8.6584,
+                "img": "https://images.fidhouse.com/fidelitynews/wp-content/uploads/sites/9/2014/12/Palmengarten-francoforte-72712-61281435-e1445677348769.jpg?width=1280&height=720&quality=80"
+            },
+            {
+                "nome": "Main Tower",
+                "descrizione": "Grattacielo con piattaforma panoramica sulla città.",
+                "lat": 50.1106,
+                "lng": 8.6784,
+                "img": "https://assets.isu.pub/document-structure/210730061932-ad0cd5978da8714bcba309d2f9836ae2/v1/98fd0fa8e7b6b75bc1f10fab51fe6501.jpeg?width=720&quality=85,50"
+            },
+            {
+                "nome": "Museo della Comunicazione",
+                "descrizione": "Museo interattivo dedicato a comunicazione e media.",
+                "lat": 50.1140,
+                "lng": 8.6811,
+                "img": "https://www.kinderkulturmonat.de/pictures/2221/78c4ae4d37e77281f9cacea449c251cb6590294f/museumf_rkommunikation_HagenWiemann_mspt.jpg"
+            },
+            {
+                "nome": "Chiesa di San Paolo",
+                "descrizione": "Edificio storico legato alla storia democratica tedesca.",
+                "lat": 50.1102,
+                "lng": 8.6828,
+                "img": "https://cdn.getyourguide.com/image/format=auto,fit=crop,gravity=auto,quality=60,width=450,height=450,dpr=2/tour_img/191b0aa9898b0bc7dc6ac565f95d8722d33c0da2a51ea8dae1ea673128593089.jpg"
+            },
+            {
+                "nome": "Zeil",
+                "descrizione": "Principale via dello shopping nel centro di Francoforte.",
+                "lat": 50.1128,
+                "lng": 8.6785,
+                "img": "https://d2dzi65yjecjnt.cloudfront.net/181335-1.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "San Pietroburgo",
+        "paese": "Russia",
+        "POI": [
+            {
+                "nome": "Ermitage",
+                "descrizione": "Uno dei maggiori musei d'arte e cultura al mondo.",
+                "lat": 59.9398,
+                "lng": 30.3146,
+                "img": "https://datacenter-a3.vudoo.org/390780/fotogallery/1/O_11147.jpg"
+            },
+            {
+                "nome": "Cattedrale di Sant'Isacco",
+                "descrizione": "Imponente chiesa con cupola dorata.",
+                "lat": 59.9343,
+                "lng": 30.3069,
+                "img": "https://i0.wp.com/azonzoconzazzu.com/wp-content/uploads/2020/07/2019-08-09_St.Petersburg_013.jpg?fit=1024%2C683&ssl=1"
+            },
+            {
+                "nome": "Fortezza di Pietro e Paolo",
+                "descrizione": "Antica fortezza sul fiume Neva.",
+                "lat": 59.9509,
+                "lng": 30.3162,
+                "img": "https://www.sanbitter.it/sites/default/files/san-pietroburgo-fortezza-pietro-paolo-notte.jpg"
+            },
+            {
+                "nome": "Prospettiva Nevskij",
+                "descrizione": "Viale principale di negozi e monumenti.",
+                "lat": 59.9332,
+                "lng": 30.3556,
+                "img": "https://media.istockphoto.com/id/2172308968/it/foto/panorama-della-prospettiva-nevsky-con-la-casa-zinger-e-lammiragliato-san-pietroburgo-russia.jpg?s=612x612&w=0&k=20&c=Y8_eka-xssT1vrOZvbbzyCbYn86vgG3Z2ijOYsQ43yw="
+            },
+            {
+                "nome": "Chiesa del Salvatore sul Sangue Versato",
+                "descrizione": "Chiesa ortodossa con mosaici colorati.",
+                "lat": 59.9405,
+                "lng": 30.3285,
+                "img": "https://images.fidhouse.com/fidelitynews/wp-content/uploads/sites/9/2014/12/Chiesa-del-Salvatore-Sul-Sangue-Versato-70600054.jpg"
+            },
+            {
+                "nome": "Teatro Mariinskij",
+                "descrizione": "Famoso teatro d'opera e balletto.",
+                "lat": 59.9345,
+                "lng": 30.3377,
+                "img": "https://operaincasa.com/wp-content/uploads/2015/04/mariinski.jpg"
+            },
+            {
+                "nome": "Giardini d'Estate",
+                "descrizione": "Storici giardini e parchi con statue e fontane.",
+                "lat": 59.9375,
+                "lng": 30.3066,
+                "img": "https://thumbs.dreamstime.com/b/giardino-di-estate-san-pietroburgo-35754660.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Mosca",
+        "paese": "Russia",
+        "POI": [
+            {
+                "nome": "Piazza Rossa",
+                "descrizione": "Piazza principale con il Cremlino e la Cattedrale di San Basilio.",
+                "lat": 55.7539,
+                "lng": 37.6208,
+                "img": "https://images.placesonline.com/photos/mosca_163662844-min-jpeg_198356_1623751101.jpg?quality=80&w=637"
+            },
+            {
+                "nome": "Cremlino",
+                "descrizione": "Antica fortezza cuore politico di Mosca.",
+                "lat": 55.7520,
+                "lng": 37.6175,
+                "img": "https://cache-graphicslib.viator.com/graphicslib/page-images/742x525/152026_TheKremlinMoscow_shutterstock_165671768.jpg"
+            },
+            {
+                "nome": "Cattedrale di San Basilio",
+                "descrizione": "Iconica cattedrale con cupole colorate.",
+                "lat": 55.7525,
+                "lng": 37.6231,
+                "img": "https://www.civitatis.com/f/rusia/moscu/galeria/vista-catedral-san-basilio-moscu.jpg"
+            },
+            {
+                "nome": "Teatro Bolshoi",
+                "descrizione": "Famoso teatro d'opera e balletto.",
+                "lat": 55.7601,
+                "lng": 37.6188,
+                "img": "https://www.vernicifirewall.it/wp-content/uploads/2019/08/teatro-bolshoi_03.jpg"
+            },
+            {
+                "nome": "Galleria Tretyakov",
+                "descrizione": "Museo con la più vasta collezione di arte russa.",
+                "lat": 55.7413,
+                "lng": 37.6208,
+                "img": "https://www.visitrussia.com/assets/thumbnails/fe/feb415d6d93228267e802e0eec679e79.jpg"
+            },
+            {
+                "nome": "Viale Arbat",
+                "descrizione": "Strada pedonale storica con negozi e artisti di strada.",
+                "lat": 55.7504,
+                "lng": 37.5949,
+                "img": "https://www.eastjournal.net/wp-content/uploads/2025/07/moscow-arbat-2721393931.jpg"
+            },
+            {
+                "nome": "Parco Gorkij",
+                "descrizione": "Ampio spazio verde con attività culturali e sportive.",
+                "lat": 55.7294,
+                "lng": 37.6010,
+                "img": "https://thumbs.dreamstime.com/b/vista-dell-entrata-del-parco-gorky-minsk-bielorussia-agosto-dei-bambini-tsentralniy-detskiy-park-central-children-s-chiamato-158462085.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Firenze",
+        "paese": "Italia",
+        "POI": [
+            {
+                "nome": "Duomo di Firenze (Santa Maria del Fiore)",
+                "descrizione": "Cattedrale con la grande cupola di Brunelleschi.",
+                "lat": 43.7731,
+                "lng": 11.2560,
+                "img": "https://content.storicang.it/medio/2020/12/02/la-facciata-della-cattedrale-fu-completamente-ricostruita-in-stile-neogotico-su-un-progetto-di-emilio-de-fabris-basato-sul-disegno-originale-di-giotto-nel-1887_de53ba51_800x533.jpg"
+            },
+            {
+                "nome": "Ponte Vecchio",
+                "descrizione": "Ponte storico con botteghe di gioiellieri sul fiume Arno.",
+                "lat": 43.7678,
+                "lng": 11.2530,
+                "img": "https://www.toscananovecento.it/wp-content/uploads/2016/07/Ponte-Vecchio.jpg"
+            },
+            {
+                "nome": "Galleria degli Uffizi",
+                "descrizione": "Museo con capolavori del Rinascimento.",
+                "lat": 43.7679,
+                "lng": 11.2556,
+                "img": "https://florencewhatelse.it/wp-content/uploads/2022/03/Palazzo-Pitti-Galleria-Palatina-24.jpg"
+            },
+            {
+                "nome": "Palazzo Pitti",
+                "descrizione": "Residenza storica con musei e giardini.",
+                "lat": 43.7634,
+                "lng": 11.2530,
+                "img": "https://www.beculture.it/wp-content/uploads/2024/07/Palazzo-Pitti.jpg"
+            },
+            {
+                "nome": "Giardini di Boboli",
+                "descrizione": "Splendidi giardini rinascimentali dietro Palazzo Pitti.",
+                "lat": 43.7607,
+                "lng": 11.2476,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/2b/86/68/caption.jpg?w=800&h=400&s=1"
+            },
+            {
+                "nome": "Piazza della Signoria",
+                "descrizione": "Piazza centrale con statue e Palazzo Vecchio.",
+                "lat": 43.7696,
+                "lng": 11.2558,
+                "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/09/18/b2/aa.jpg"
+            },
+            {
+                "nome": "Basilica di Santa Croce",
+                "descrizione": "Chiesa rinascimentale con tombe di grandi italiani.",
+                "lat": 43.7709,
+                "lng": 11.2634,
+                "img": "https://i0.wp.com/marainainviaggio.com/wp-content/uploads/2019/03/img_20181014_180040-015039869217475569837.jpeg?fit=1200,960&ssl=1&w=640"
+            }
+        ]
+    },
+    {
+        "citta": "Palma di Maiorca",
+        "paese": "Spagna",
+        "POI": [
+            {
+                "nome": "Cattedrale di Palma (La Seu)",
+                "descrizione": "Imponente cattedrale gotica con vista sul mare.",
+                "lat": 39.5696,
+                "lng": 2.6502,
+                "img": "https://cdn-imgix.headout.com/media/images/01ae23343b66eb5207f6444565cea100-24021-Palma-TickettoCathedralofMajorcaandTerraceswithOptionalAudioGuide-35.jpg?auto=format&w=900&h=562.5&q=90&ar=16%3A10&crop=faces%2Ccenter&fit=crop"
+            },
+            {
+                "nome": "Castello di Bellver",
+                "descrizione": "Castello circolare con panorama sulla città e il porto.",
+                "lat": 39.5713,
+                "lng": 2.6282,
+                "img": "https://castlesintheworld.wordpress.com/wp-content/uploads/2014/07/castello-bellver-di-palma-di-maiorca2.jpg"
+            },
+            {
+                "nome": "Passeig des Born",
+                "descrizione": "Elegante viale pedonale con negozi e caffè.",
+                "lat": 39.5690,
+                "lng": 2.6480,
+                "img": "https://abcmallorcastorage.blob.core.windows.net/images/2018/12/torrent-sa-riera-palma.jpg"
+            },
+            {
+                "nome": "Palazzo dell'Almudaina",
+                "descrizione": "Residenza reale storica in stile moresco.",
+                "lat": 39.5692,
+                "lng": 2.6472,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/fd/f8/0b/caption.jpg?w=800&h=400&s=1"
+            },
+            {
+                "nome": "Museo d'Arte Contemporanea Es Baluard",
+                "descrizione": "Museo con opere di arte moderna e contemporanea.",
+                "lat": 39.5616,
+                "lng": 2.6324,
+                "img": "https://i.pinimg.com/736x/aa/cd/2d/aacd2dfb1888223f92c347ccc0204ead.jpg"
+            },
+            {
+                "nome": "Mercado de l'Olivar",
+                "descrizione": "Mercato coperto con prodotti freschi locali.",
+                "lat": 39.5731,
+                "lng": 2.6483,
+                "img": "https://images.mnstatic.com/97/b5/97b5258f063a665d383240c435078618.jpg"
+            },
+            {
+                "nome": "Baia di Palma",
+                "descrizione": "Spiaggia e porto turistico con attività ricreative.",
+                "lat": 39.5562,
+                "lng": 2.6244,
+                "img": "https://cdn.traghetti.com/porti/palma-de-mallorca195-20983.jpg"
+            }
+        ]
+    },
+    {
+        "citta": "Amburgo",
+        "paese": "Germania",
+        "POI": [
+            {
+                "nome": "Porto di Amburgo",
+                "descrizione": "Secondo porto europeo, ricco di storia e attività.",
+                "lat": 53.5461,
+                "lng": 9.9661,
+                "img": "https://www.ilmitte.com/wp-content/uploads/2023/09/amburgo-2.jpg"
+            },
+            {
+                "nome": "Speicherstadt",
+                "descrizione": "Zona di magazzini storici patrimonio UNESCO.",
+                "lat": 53.5438,
+                "lng": 9.9841,
+                "img": "https://www.hamburg-tourism.de/images/756DTW4EjcA/rs:fill-down:958:716/sharpen:1.2/cb:/g:ce/aHR0cHM6Ly93d3cuaGFtYnVyZy10cmF2ZWwuY29tL2ZpbGVhZG1pbi9yZWRha3Rpb24vMF9oYW1idXJnX2Fob2kvQ29udGVudC9Gb3Rvc3BvdHNfU3BlaWNoZXJzdGFkdC9mb3Rvc3BvdHMtc3BlaWNoZXJzdGFkdC1jLWFkb2Jlc3RvY2staWdvci10aWNob25vdy10ZWFzZXItd2ViLTk1OHg3MTYuanBn"
+            },
+            {
+                "nome": "Hamburger Kunsthalle",
+                "descrizione": "Importante museo d'arte con collezioni dal Medioevo.",
+                "lat": 53.5570,
+                "lng": 9.9787,
+                "img": "https://www.giordanaquerceto.com/wp-content/uploads/2010/04/arte-832x554.jpg"
+            },
+            {
+                "nome": "Elbphilharmonie",
+                "descrizione": "Moderna sala da concerto con architettura iconica.",
+                "lat": 53.5416,
+                "lng": 9.9847,
+                "img": "https://cdn.getyourguide.com/image/format=auto,fit=contain,gravity=auto,quality=60,width=1440,height=650,dpr=1/tour_img/686456c96154fc01e13505b58eb899c2cae73bb48189a529414efaaf2ef7dde4.jpg"
+            },
+            {
+                "nome": "Chiesa di San Michele",
+                "descrizione": "Simbolo barocco di Amburgo con torre panoramica.",
+                "lat": 53.5509,
+                "lng": 9.9817,
+                "img": "https://img.freepik.com/foto-premium/chiesa-di-san-michele-a-bamberg-dell-alta-franconia-in-germania-si-chiama-anche-michaelskirche-si-trova-sulla-sommita-della-collina_250132-9595.jpg"
+            },
+            {
+                "nome": "Planten un Blomen",
+                "descrizione": "Grande parco urbano con aree di relax e laghetti.",
+                "lat": 53.5561,
+                "lng": 9.9864,
+                "img": "https://www.hamburg-tourism.de/images/wdPqZKzm5VA/rs:fill-down:636:476/sharpen:1.2/cb:/g:ce/aHR0cHM6Ly93d3cuaGFtYnVyZy10b3VyaXNtLmRlL2ZpbGVhZG1pbi9yZWRha3Rpb24vMV9EYXNfaXN0X0hhbWJ1cmcvRGllX1dlbHRfaW5fSGFtYnVyZy9FbW90aW9uYWxlX1VFYmVyc2ljaHRzc2l0ZS9KYXBhbmlzY2hlci1HYXJ0ZW5fUGxhbnRlbi11bi1CbG9tZW5fQy1mb3RvLXNlbGVjdF9BZG9iZVN0b2NrXzI0MDUyOTcxMi5qcGc"
+            },
+            {
+                "nome": "Reeperbahn",
+                "descrizione": "Famosa via della vita notturna e dei divertimenti.",
+                "lat": 53.5497,
+                "lng": 9.9610,
+                "img": "https://quadro.burda-forward.de/ctf/74e6a427-b449-4f94-951e-d2071b3c0545.bdec4e75-bec9-4a02-9404-4b2a139f2525.jpeg?im=RegionOfInterestCrop%3D%28800%2C600%29%2CregionOfInterest%3D%28400%2C300%29&hash=c4c6257eb18dffdedae9cf31a84e03f591d7d5a74fe47eb36c8046dbbdf5210c"
+            }
+        ]
+    },
+    {
+        "citta": "Bruges",
+        "paese": "Belgio",
+        "POI": [
+            {
+                "nome": "Piazza del Mercato",
+                "descrizione": "Piazza centrale con il campanile storico.",
+                "lat": 51.2093,
+                "lng": 3.2247,
+                "img": "https://thumbs.dreamstime.com/b/piazza-di-mercato-bruges-belgio-giugno-vista-panoramica-market-square-una-bellissima-giornata-estiva-163901874.jpg" 
+            },
+            {
+                "nome": "Campanile di Bruges",
+                "descrizione": "Torre alta da cui si gode una vista sulla città.",
+                "lat": 51.2089,
+                "lng": 3.2247,
+                "img": "https://media.istockphoto.com/id/2075066982/it/foto/bruges-belgio-alba-a-burg-torre-del-campanile-destinazione-di-viaggio-delle-fiandre.jpg?s=612x612&w=0&k=20&c=z52in_xjlX240jQwXq3Cj-2-pAnLCEfFo9YHz2LdqIc="
+            },
+            {
+                "nome": "Basilica del Sacro Sangue",
+                "descrizione": "Chiesa con reliquia del sangue di Cristo.",
+                "lat": 51.2085,
+                "lng": 3.2239,
+                "img": "https://www.freetour.com/images/tours/16799/church-of-the-savior-on-the-spilled-blood-01.jpg"
+            },
+            {
+                "nome": "Canali di Bruges",
+                "descrizione": "Rete di canali pittoreschi per gite in barca.",
+                "lat": 51.2090,
+                "lng": 3.2240,
+                "img": "https://www.belgio.info/wp-content/uploads/sites/7/bruges-canali-notte.jpg"
+            },
+            {
+                "nome": "Museo Groeninge",
+                "descrizione": "Collezione d'arte fiamminga e belga.",
+                "lat": 51.2069,
+                "lng": 3.2262,
+                "img": "https://mydailyartdisplay.uk/wp-content/uploads/2024/08/groeninge-museum.jpg"
+            },
+            {
+                "nome": "Minnewater Park",
+                "descrizione": "Parco romantico noto come Lago dell'Amore.",
+                "lat": 51.2016,
+                "lng": 3.2205,
+                "img": "https://images.musement.com/cover/0158/86/adobestock-99779581-jpeg_header-15785105.jpg?w=1200&h=630&q=95&fit=crop"
+            },
+            {
+                "nome": "Chiesa di Nostra Signora",
+                "descrizione": "Chiesa con sculture di Michelangelo.",
+                "lat": 51.2061,
+                "lng": 3.2243,
+                "img": "https://aws-tiqets-cdn.imgix.net/images/content/4c178a670d1e4ad3ae3bc097bee69f7c.jpg?auto=format%2Ccompress&fit=crop&ixlib=python-3.2.1&q=70"
+            }
+        ]
+    },
+    {
+        "citta": "Edimburgo",
+        "paese": "Scozia",
+        "POI": [
+            {
+                "nome": "Castello di Edimburgo",
+                "descrizione": "Fortezza storica con musei e vista sulla città.",
+                "lat": 55.9486,
+                "lng": -3.1999,
+                "img": "https://scoziatour.com/contenido/uploads/castilloEdimburgo_explanada.jpg"
+            },
+            {
+                "nome": "Royal Mile",
+                "descrizione": "Strada storica che collega il castello al Palazzo di Holyrood.",
+                "lat": 55.9509,
+                "lng": -3.1878,
+                "img": "https://www.greatbritain.info/it/wp-content/uploads/sites/153/scozia-edimburgo-royal-mile-giorno.jpg"
+            },
+            {
+                "nome": "Arthur's Seat",
+                "descrizione": "Collina vulcanica con panorami spettacolari su Edimburgo.",
+                "lat": 55.9444,
+                "lng": -3.1611,
+                "img": "https://www.theevolista.com/wp-content/uploads/2023/07/Arthurs-Seat-Weekend-in-Edinburgh.jpg"
+            },
+            {
+                "nome": "Holyrood Palace",
+                "descrizione": "Residenza ufficiale della regina in Scozia.",
+                "lat": 55.9520,
+                "lng": -3.1746,
+                "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/00/df/a4/palace-of-holyroodhouse.jpg?w=900&h=500&s=1"
+            },
+            {
+                "nome": "National Gallery of Scotland",
+                "descrizione": "Museo con arte europea che spazia dal Rinascimento al XIX secolo.",
+                "lat": 55.9502,
+                "lng": -3.1906,
+                "img": "https://cdn.loquis.com/prod/loquis/pictures/949e1e36-75a7-424d-b51d-07fa16805cae-720.jpg"
+            },
+            {
+                "nome": "Princes Street Gardens",
+                "descrizione": "Giardini pubblici nel centro città.",
+                "lat": 55.9510,
+                "lng": -3.1981,
+                "img": "https://st2.depositphotos.com/1723045/7847/i/450/depositphotos_78471640-stock-photo-bank-of-scotland-building-in.jpg"
+            },
+            {
+                "nome": "Scott Monument",
+                "descrizione": "Monumento gotico dedicato a Sir Walter Scott.",
+                "lat": 55.9504,
+                "lng": -3.1969,
+                "img": "https://www.hertzpageo.com/img/!%20-%20AAA%20-%20Edinburgh%20-%20August%202023/Images_inside_1119x738_6.jpg"
+            }
+        ]
+    }
+]

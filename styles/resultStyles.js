@@ -1,0 +1,331 @@
+import { StyleSheet } from 'react-native';
+
+export default StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: '#c4dafcff',
+    },
+    content: {
+        flex: 1,
+        paddingHorizontal: 20,
+        paddingTop: 10,
+    },
+    header: {
+        marginBottom: 20,
+    },
+    backButtonResult: {
+        alignSelf: 'flex-start',
+        backgroundColor: 'rgba(255, 255, 255, 0.79)',
+        borderRadius: 12,
+        paddingVertical: 5,
+        paddingHorizontal: 10,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 4,
+        elevation: 2,
+        marginTop: 35,
+        marginBottom: 6
+    },
+    backButtonText: {
+        fontSize: 16,
+        fontWeight: '600',
+        color: '#374151',
+    },
+    citySection: {
+        backgroundColor: '#ffffff',
+        borderRadius: 20,
+        padding: 24,
+        marginBottom: 20,
+        alignItems: 'center',
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.1,
+        shadowRadius: 12,
+        elevation: 4,
+    },
+    cityLabel: {
+        fontSize: 16,
+        color: '#64748b',
+        fontWeight: '500',
+        marginBottom: 8,
+    },
+    cityName: {
+        fontSize: 22,
+        fontWeight: '900',
+        color: '#1e293b',
+        textAlign: 'center',
+        marginBottom: 20,
+    },
+    statsBar: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: '#f8fafc',
+        borderRadius: 12,
+        paddingVertical: 12,
+        paddingHorizontal: 20,
+    },
+    statItem: {
+        alignItems: 'center',
+        flex: 1,
+    },
+    statNumber: {
+        fontSize: 20,
+        fontWeight: '800',
+        color: '#2563eb',
+        marginBottom: 4,
+    },
+    statLabel: {
+        fontSize: 12,
+        color: '#6b7280',
+        fontWeight: '500',
+    },
+    statDivider: {
+        width: 1,
+        height: 30,
+        backgroundColor: '#e5e7eb',
+        marginHorizontal: 20,
+    },
+    listSection: {
+        flex: 1,
+    },
+    listTitle: {
+        fontSize: 18,
+        fontWeight: '700',
+        color: '#374151',
+        marginBottom: 16,
+        textAlign: 'center',
+    },
+    // Nuovi stili per i pulsanti
+    toggleContainer: {
+        flexDirection: 'row',
+        backgroundColor: '#ffffff',
+        borderRadius: 16,
+        padding: 4,
+        marginBottom: 16,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 8,
+        elevation: 3,
+    },
+    switchButton: {
+        flex: 1,
+        backgroundColor: 'transparent',
+        paddingVertical: 12,
+        paddingHorizontal: 16,
+        borderRadius: 12,
+        marginHorizontal: 4,
+        alignItems: 'center',
+        justifyContent: 'center',
+    },
+    switchButtonActive: {
+        backgroundColor: '#2563eb',
+        shadowColor: '#2563eb',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.3,
+        shadowRadius: 8,
+        elevation: 4,
+    },
+    switchText: {
+        fontSize: 14,
+        fontWeight: '600',
+        color: '#374151',
+        textAlign: 'center',
+    },
+    switchTextActive: {
+        color: '#ffffff',
+        fontWeight: '700',
+    },
+    mapTypeButton: {
+        backgroundColor: '#ffffff',
+        paddingVertical: 10,
+        paddingHorizontal: 16,
+        borderRadius: 12,
+        marginBottom: 12,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 6,
+        elevation: 2,
+        alignItems: 'center',
+        alignSelf: 'flex-end',
+    },
+    mapTypeText: {
+        fontSize: 13,
+        fontWeight: '600',
+        color: '#374151',
+    },
+    poiList: {
+        flex: 1,
+    },
+    listContent: {
+        paddingBottom: 20,
+    },
+    poiCard: {
+        backgroundColor: '#ffffff',
+        borderRadius: 16,
+        padding: 20,
+        marginBottom: 16,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 8,
+        elevation: 3,
+        minHeight: 160
+    },
+    poiHeader: {
+        flexDirection: 'row',
+        alignItems: 'flex-start',
+        marginBottom: 12,
+    },
+    poiNumber: {
+        backgroundColor: '#2563eb',
+        color: '#ffffff',
+        fontSize: 14,
+        fontWeight: '700',
+        width: 28,
+        height: 28,
+        borderRadius: 14,
+        textAlign: 'center',
+        lineHeight: 28,
+        marginRight: 12,
+    },
+    poiTitleContainer: {
+        flex: 1,
+    },
+    poiTitle: {
+        fontSize: 18,
+        fontWeight: '700',
+        color: '#1e293b',
+        lineHeight: 24,
+    },
+    poiDescription: {
+        fontSize: 14,
+        color: '#64748b',
+        lineHeight: 20,
+        marginBottom: 16,
+    },
+    poiLocation: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: '#f1f5f9',
+        padding: 10,
+        borderRadius: 12,
+        marginTop: 'auto'
+    },
+    locationIcon: {
+        fontSize: 16,
+        marginRight: 8,
+    },
+    locationText: {
+        fontSize: 13,
+        color: '#475569',
+        fontWeight: '500',
+    },
+    // Error states
+    errorContainer: {
+        flex: 1,
+        justifyContent: 'center',
+        alignItems: 'center',
+        backgroundColor: '#fdddddff',
+        borderRadius: 20,
+        padding: 40,
+        margin: 20,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.1,
+        shadowRadius: 12,
+        elevation: 4,
+    },
+    errorIcon: {
+        fontSize: 48,
+        marginBottom: 16,
+    },
+    errorTitle: {
+        fontSize: 24,
+        fontWeight: '800',
+        color: '#1e293b',
+        marginBottom: 8,
+        textAlign: 'center',
+    },
+    errorSubtitle: {
+        fontSize: 16,
+        color: '#64748b',
+        textAlign: 'center',
+    },
+    mappa: {
+        width: '100%',
+        height: 300,
+        borderRadius: 12,
+        marginBottom: 25,
+    },
+    buttonSwitch: {
+        backgroundColor: '#ffffff',
+        paddingVertical: 10,
+        paddingHorizontal: 16,
+        borderRadius: 12,
+        marginBottom: 12,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 6,
+        elevation: 2,
+        alignItems: 'center',
+    },
+    buttonSwitchText: {
+        color: '#000',
+        fontWeight: '800',
+    },
+    poiCardHorizontal: {
+        backgroundColor: '#ffffff',
+        borderRadius: 16,
+        padding: 16,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 8,
+        elevation: 3,
+        width: 280,
+        maxHeight: 380,
+        margin: 8,
+    },
+    poiCardSelected: {
+        borderWidth: 3,
+        borderColor: '#2563eb',
+        backgroundColor: '#f0f7ff'
+    },
+    poiDescriptionHorizontal: {
+        fontSize: 14,
+        color: '#64748b',
+        lineHeight: 18,
+        marginTop: 10,
+        marginBottom: 5,
+        numberOfLines: 3 // Limita a 3 righe
+    },
+    imageContainer: {
+        width: '100%', // Usa tutta la larghezza disponibile
+        height: 140,
+        borderRadius: 12,
+        overflow: 'hidden',
+        marginBottom: 12
+    },
+    cardImg: {
+        width: 250,
+        height: 140,
+        borderRadius: 12,
+        reiseMode: 'cover'
+    },
+    iconMenu: {
+        width: 20,
+        height: 20
+    },
+    preferitoContainer: {
+        marginTop: -13,
+        paddingLeft: 5
+    },
+    preferito: {
+        fontSize: 20,
+        fontWeight: '700',
+    }
+})
